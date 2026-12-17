@@ -1,0 +1,20 @@
+# IMDb data: do not publish raw or processed files (see README for download links)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / Next.js
+node_modules/
+.next/
+next-env.d.ts
+.env
+
+# Local catalog exports and environment overrides
+/movies_*.csv
+.env.*
+
+*.tsbuildinfo
+src/picks.json
